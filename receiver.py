@@ -1,9 +1,6 @@
 """课堂画面接收器 — 旧版 UDP 1989 局域网屏幕广播的实验接收器。
 
 Python 3.10+, Pillow, numpy。只接收，不向网络发送任何数据。
-
-协议分析、抓包、解码验证与调试：DeepSeek-V4.1-Flash-1214。
-接收器代码拼装与界面实现：GPT-6.3 Astra。
 """
 import socket, struct, time, zlib, threading, queue, sys
 from pathlib import Path
